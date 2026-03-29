@@ -26,8 +26,8 @@
 
 ```bash
 # リポジトリをクローン
-git clone https://github.com/utakatanoyume/kabu.git
-cd kabu
+git clone https://github.com/utakatanoyume/StockCycle.git
+cd StockCycle
 
 # 依存パッケージをインストール
 pip install -r requirements.txt
@@ -58,7 +58,7 @@ streamlit run cycle_analyzer.py
 ## ファイル構成
 
 ```
-kabu/
+StockCycle/
 ├── cycle_analyzer.py      # メインアプリケーション
 ├── variable_chart.py      # チャート生成ユーティリティ
 ├── chart.command          # 実行スクリプト
