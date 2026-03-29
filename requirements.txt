@@ -1,0 +1,5 @@
+streamlit>=1.28.0
+yfinance>=0.2.32
+mplfinance>=0.12.9
+pandas>=2.0.0
+python-dateutil>=2.8.2

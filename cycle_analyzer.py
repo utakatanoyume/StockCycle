@@ -6,7 +6,7 @@ from datetime import datetime
 from dateutil.relativedelta import relativedelta
 
 st.set_page_config(layout="wide")
-st.title("権利日サイクル・比較分析")
+st.title("StockCycle - 権利日サイクル分析")
 
 # サイドバー設定
 st.sidebar.header("分析設定")
