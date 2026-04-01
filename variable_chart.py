@@ -9,7 +9,7 @@ st.title("My Stock Chart Analyzer")
 
 # --- サイドバーの設定 ---
 st.sidebar.header("設定")
-ticker = st.sidebar.text_input("銘柄コード (例: 9942.T)", "9942.T")
+ticker = st.sidebar.text_input("銘柄コード (例: 9432.T)", "9432.T")
 
 # 日付選択（デフォルトは今日から1年前〜今日）
 today = datetime.today()
